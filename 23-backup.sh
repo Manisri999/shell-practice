@@ -50,3 +50,7 @@ log "source directory: $SOURCE_DIR"
 log "destination directory: $DEST_DIR"
 log "days: $DAYS"
 
+if [ -z "$FILES" ]; then
+    log "No files to archive....$Y Skipping $N"
+fi
+
