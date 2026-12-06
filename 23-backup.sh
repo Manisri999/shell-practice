@@ -58,7 +58,7 @@ else
     log "files found to archive....$G Proceeding $N"
     TIMESTAMP=$(date '+%F_%H-%M-%S')    
     ZIP_FILE="$DEST_DIR/app-logs-$TIMESTAMP.tar.gz"
-    echo "Archive_name : $ZIP_FILE_NAME"
+    echo "Archive_name : $ZIP_FILE"
 
 fi
 
