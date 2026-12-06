@@ -52,5 +52,13 @@ log "days: $DAYS"
 
 if [ -z "$FILES" ]; then
     log "No files to archive....$Y Skipping $N"
+
+else 
+    #app-logs-$timestamp.zip
+    log "files found to archive....$G Proceeding $N"
+    TIMESTAMP=$(date '+%F_%H-%M-%S')    
+    ZIP_FILE="$DEST_DIR/app-logs-$TIMESTAMP.tar.gz"
+    echo "Archive_name : $ZIP_FILE_NAME"
+
 fi
 
